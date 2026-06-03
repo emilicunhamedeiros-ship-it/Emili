@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Terra Viva | Bio-Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">🌿 Terra<span>Viva</span></div>
+        <nav>
+            <p>O futuro da agricultura é regenerativo.</p>
+        </nav>
+    </header>
+
+    <main>
+        <section class="dashboard">
+            <h2>Bio-Monitoramento em Tempo Real</h2>
+            <p class="subtitle">Simulação de dados de uma fazenda vertical regenerativa urbana.</p>
+            
+            <div class="grid-cards">
+                <div class="card">
+                    <h3>Água Economizada</h3>
+                    <p class="metric" id="water-metric">0L</p>
+                    <span class="badge">Sistema Hidropônico</span>
+                </div>
+                <div class="card">
+                    <h3>Saúde do Solo</h3>
+                    <p class="metric" id="soil-metric">94%</p>
+                    <span class="badge">Biodiversidade Ativa</span>
+                </div>
+                <div class="card">
+                    <h3>CO₂ Sequestrado</h3>
+                    <p class="metric" id="co2-metric">0kg</p>
+                    <span class="badge">Créditos de Carbono</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="simulator-section">
+            <h2>Simulador de Ecossistema</h2>
+            <p class="subtitle">Escolha uma ação sustentável e veja o impacto imediato na saúde da sua plantação virtual.</p>
+            
+            <div class="simulator-container">
+                <div class="controls">
+                    <button class="btn" onclick="simularAcao('compostagem')">🍂 Adicionar Compostagem</button>
+                    <button class="btn" onclick="simularAcao('gotejamento')">💧 Irrigação por Gotejamento</button>
+                    <button class="btn" onclick="simularAcao('policultura')">🐝 Plantar Policultura (Flores + Vegetais)</button>
+                </div>
+                
+                <div class="visual-display">
+                    <div id="status-eco">Seu solo está pronto. Escolha uma ação acima!</div>
+                    <div class="farm-display" id="farm-visual">🌱</div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Terra Viva - Cultivando Ideias Ideais.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
